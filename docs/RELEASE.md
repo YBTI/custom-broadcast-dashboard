@@ -46,15 +46,8 @@ electron-builder によって `release/` ディレクトリに以下が生成さ
 ### リリースビルド (推奨)
 
 ```bash
-npm run release
+npm run package
 ```
-
-このコマンド一つで以下をすべて実行します。
-
-1. `dist/` `dist-electron/` `release/` を削除 (クリーン)
-2. React フロントエンドをビルド (`tsc -b && vite build`)
-3. Electron メインプロセスをビルド (`tsc -p tsconfig.electron.json`)
-4. electron-builder でインストーラーを生成
 
 完了後、`release/` ディレクトリに `.exe` ファイルが生成されます。
 

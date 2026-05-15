@@ -1,7 +1,7 @@
 {
   "name": "custom-broadcast-dashboard",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.1.0",
   "main": "dist-electron/main.js",
   "scripts": {
     "dev": "vite",
@@ -9,9 +9,7 @@
     "build:electron": "tsc -p tsconfig.electron.json",
     "build": "npm run build:renderer && npm run build:electron",
     "electron:start": "npm run build:electron && electron .",
-    "clean": "npx rimraf dist dist-electron release",
     "package": "npm run build && electron-builder build --win",
-    "release": "npm run clean && npm run build && electron-builder build --win",
     "lint": "eslint .",
     "preview": "vite preview"
   },

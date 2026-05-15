@@ -1,9 +1,12 @@
-import { app, BrowserWindow, ipcMain } from 'electron';
+import {app, BrowserWindow, ipcMain, Menu} from 'electron';
 import path from 'path';
 
 // Load all IPC handlers
 import './youtube-api';
 import './liveshell-api';
+
+// アプリ全体のメニューを完全に無効化する
+Menu.setApplicationMenu(null);
 
 let mainWindow: BrowserWindow | null;
 
